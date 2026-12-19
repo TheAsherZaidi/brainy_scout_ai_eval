@@ -1,0 +1,5 @@
+pytest
+requests
+pytest-html
+jinja2
+pydantic
